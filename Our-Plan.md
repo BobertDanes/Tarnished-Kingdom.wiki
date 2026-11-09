@@ -1,0 +1,2 @@
+Lets get down to business. what are we gonna do for the story, music, and overall style? well, as the designated story-maker, and assistant designer (Razer is head of design) I feel it's my job to tell you about the plan of the game, and how we are gonna execute it.
+First, the game is gonna go through many different stages, to test out which direction we want to officially take the project. we are currently testing out the text adventure format.
