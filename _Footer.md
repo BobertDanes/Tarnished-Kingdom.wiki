@@ -1,3 +1,0 @@
-we have very little idea what we are doing for the story, but we have a very rough idea. ALL THINGS SAID HERE ARE SUBJECT/GOING TO CHANGE! also this is meant for the final game, not text adventure or anything. that's why there is a movement tutorial.
-
-You are dreaming about being an adventurer, traversing a dungeon. this is where the movement tutorial takes place. when you reach the end of the dungeon you wake up to find your village in flames, and evil forces are attacking. this is where the combat tutorial takes place. after you are able to drive the enemy back, your home is ruined. you decide to set out on a journey to destroy the evil plaguing the land. this is the tutorial and that is all of the finished story LOL.
