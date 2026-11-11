@@ -1,3 +1,3 @@
 Welcome to the Tarnished-Kingdom wiki!
-Here you can write down stuff about the game. want a change? ask here! want to yap about the project? do it here!
+Here you can read about the game, it's contents, and its progress towards completion!
 For those new here, Tarnished kingdom is an RPG in the works, taking inspiration from old-school RPGs, as well as some newer RPGs that imitate older games. as of now, we are still trying to figure out what we want the game to be. A text adventure? an open world? a typical turn-based game? we have NO IDEA yet. some things are clear though, the story and the plan we have (The plan might change tho)
