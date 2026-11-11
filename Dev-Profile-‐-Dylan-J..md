@@ -1,7 +1,7 @@
 DYLAN J.
 
 JOBS
-Loremaker, assistant designer, mechanical thinker
+Loremaker, assistant designer, mechanics maker
 
 CONTRIBUTIONS
 Story (WIP), several character designs, game structure
